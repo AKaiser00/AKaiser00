@@ -21,7 +21,7 @@ Hiya! I'm a senior Computer Science major at Ithaca College, with a double minor
 - Docker
 - Git
 - Flask
-- Deno
+- Deno Deploy (Sunsetted)
 - MS Azure
 - Excel
 
